@@ -21,7 +21,7 @@ export function Home() {
       </nav>
       <main id="main-content" tabIndex={-1}>
         <header className="container-page pt-24 max-[900px]:pt-16">
-          <h1 className="t-name">{site.name}</h1>
+          <h1 className="t-name hero-name">{site.name}</h1>
           <div className="editorial-grid mt-12 gap-y-8">
             <p className="col-span-6 max-w-[20em] text-[32px] leading-tight max-[900px]:col-span-1">{site.tagline}</p>
             <div className="col-span-5 col-start-8 max-[900px]:col-span-1 max-[900px]:col-start-1">
