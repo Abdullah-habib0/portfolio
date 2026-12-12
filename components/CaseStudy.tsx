@@ -33,7 +33,7 @@ export function CaseStudy({ project, next }: CaseStudyProps) {
         ))}
         {project.figures?.map(({ src, alt, caption, width, height }) => (
           <figure className="space-y-3" key={src}>
-            <Image src={`${process.env.PORTFOLIO_BASE_PATH ?? ""}${src}} alt={alt} width={width} height={height} className="h-auto max-w-full" />
+            <Image src={`${process.env.PORTFOLIO_BASE_PATH ?? ""}${src}`} alt={alt} width={width} height={height} className="h-auto max-w-full" />
             <figcaption className="t-ui text-slate">{caption}</figcaption>
           </figure>
         ))}
