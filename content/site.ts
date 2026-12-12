@@ -2,8 +2,6 @@ export const site = {
   name: "Abdullah Habib",
   title: "AI Engineer",
   tagline: "I build AI agents, document intelligence systems, and production-ready applications.",
-  currentRole: "Associate AI Engineer at Tafsol Technologies",
-  location: "Karachi, Pakistan",
   description: "Abdullah Habib is an AI engineer in Karachi building AI agents, document intelligence systems, and production-ready applications.",
   url: "https://abdullah-habib0.github.io/portfolio/",
   email: "abdullah.habib7575@gmail.com",

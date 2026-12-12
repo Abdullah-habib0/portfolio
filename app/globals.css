@@ -56,7 +56,6 @@ h1, h2, h3 { font-weight: 600; line-height: 1.15; }
 }
 .hero-role { margin-top: 8px; color: var(--accent); font-size: 17px; font-weight: 550; }
 .hero-summary { max-width: 650px; margin-top: 15px; font-size: 16px; }
-.hero-meta { display: flex; flex-wrap: wrap; gap: 0 9px; margin-top: 8px; color: var(--muted); font-size: 14px; }
 .education span { margin-inline: 6px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .hero .actions { margin-top: 23px; }
@@ -191,7 +190,6 @@ h1, h2, h3 { font-weight: 600; line-height: 1.15; }
   .hero-summary { margin-top: 13px; }
   .hero .actions { margin-top: 17px; }
   .hero .button { padding-inline: 10px; }
-  .hero-divider { display: none; }
   .section-heading { font-size: 25px; }
   .work { padding-top: 22px; }
   .project-grid, .profile-grid, .project-card-wide { grid-template-columns: 1fr; }
