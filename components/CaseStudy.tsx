@@ -18,7 +18,10 @@ export function CaseStudy({ project, next }: CaseStudyProps) {
           <h1>{project.title}</h1>
           <p className="hero-summary">{project.summary}</p>
           <Tags items={project.stack} />
-          <a className="button button-primary" href={project.action.href}>{project.action.label}</a>
+          <div className="actions">
+            <a className="button button-primary" href={project.action.href}>{project.action.label}</a>
+            {project.repository && <a className="button" href={project.repository}>{ui.nav.github}</a>}
+          </div>
         </header>
         <ProjectPreview preview={project.preview} eager />
         {project.metrics && <Metrics metrics={project.metrics} />}

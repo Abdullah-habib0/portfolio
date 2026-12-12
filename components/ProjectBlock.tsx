@@ -23,6 +23,9 @@ export function ProjectBlock({ project, wide }: ProjectBlockProps) {
           <a className="button button-primary project-action" href={project.action.href} aria-label={`${project.action.label} for ${project.title}`}>
             {project.action.label}
           </a>
+          {project.repository && (
+            <a className="button" href={project.repository} aria-label={`View ${project.title} on GitHub`}>{ui.nav.github}</a>
+          )}
           <Link className="button button-plain" href={`/work/${project.slug}/`} aria-label={`${project.title} case study`}>
             {ui.caseStudy}
           </Link>

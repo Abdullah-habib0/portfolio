@@ -6,6 +6,7 @@ export type Project = {
   stack: string[];
   preview: { src: string; alt: string; width: number; height: number; caption?: string };
   action: { label: string; href: string };
+  repository?: string;
   metrics?: { value: string; label: string }[];
   sections: { heading: string; body: string }[];
 };
@@ -22,6 +23,7 @@ export const projects: Project[] = [
       alt: "InvoiceProof showing a synthetic invoice alongside its extracted fields and review controls.",
     },
     action: { label: "Live Demo", href: "https://invoice-proof.vercel.app/" },
+    repository: "https://github.com/Abdullah-habib0/InvoiceProof",
     sections: [
       { heading: "Extraction", body: "Upload a PDF or image to Supabase. Vercel Workflows sends it to Veryfi to extract structured fields and line items." },
       { heading: "Human review", body: "Compare extracted values with the source document side by side. Correct discrepancies before approving and exporting the record as JSON or CSV." },
@@ -39,6 +41,7 @@ export const projects: Project[] = [
       alt: "ShopCompass demo storefront with the AI shopping assistant open on the storefront homepage.",
     },
     action: { label: "Live Demo", href: "https://shopcompass.vercel.app/" },
+    repository: "https://github.com/Abdullah-habib0/ShopCompass",
     sections: [
       { heading: "Storefront assistant", body: "Next.js forwards chat requests to a FastAPI service. A LangGraph agent uses storefront tools to look up products and account data, request cart changes, and prepare order reviews." },
       { heading: "Customer confirmation", body: "Order and parcel actions run after the signed-in customer confirms a review. Supabase Auth and Postgres row-level security keep customer data separate." },
