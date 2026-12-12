@@ -1,24 +1,33 @@
 import Link from "next/link";
 import type { Project } from "@/content/projects";
-import { DiagramFrame } from "./DiagramFrame";
+import { ui } from "@/content/site";
 import { Metrics } from "./Metrics";
+import { ProjectPreview } from "./ProjectPreview";
+import { Tags } from "./Tags";
 
-type ProjectBlockProps = { project: Project };
+type ProjectBlockProps = { project: Project; wide?: boolean };
 
-export function ProjectBlock({ project }: ProjectBlockProps) {
+export function ProjectBlock({ project, wide }: ProjectBlockProps) {
+  const heading = `${project.slug}-heading`;
+
   return (
-    <article aria-labelledby={`${project.slug}-heading`} className="space-y-6">
-      <div>
-        <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
-          <h3 id={`${project.slug}-heading`} className="t-project">{project.title}</h3>
-          <p className="t-ui text-slate">{project.year}</p>
+    <article className={wide ? "project-card project-card-wide" : "project-card"} aria-labelledby={heading}>
+      <ProjectPreview preview={project.preview} eager={!wide} />
+      <div className="project-body">
+        <p className="project-category">{project.category}</p>
+        <h3 id={heading}>{project.title}</h3>
+        <p className="project-summary">{project.summary}</p>
+        {project.metrics && <Metrics metrics={project.metrics} />}
+        <Tags items={project.stack} />
+        <div className="actions project-actions">
+          <a className="button button-primary project-action" href={project.action.href} aria-label={`${project.action.label} for ${project.title}`}>
+            {project.action.label}
+          </a>
+          <Link className="button button-plain" href={`/work/${project.slug}/`} aria-label={`${project.title} case study`}>
+            {ui.caseStudy}
+          </Link>
         </div>
-        <p className="mt-3 max-w-[56ch] text-[22px]">{project.summary}</p>
       </div>
-      <DiagramFrame diagram={project.diagram} />
-      {project.metrics?.length ? <Metrics metrics={project.metrics} /> : null}
-      <p className="text-[17px]">{project.stack.join(", ")}</p>
-      <Link className="link t-ui inline-block" href={`/work/${project.slug}/`} aria-label={`Read the case study for ${project.title}`}>Read the case study</Link>
     </article>
   );
 }

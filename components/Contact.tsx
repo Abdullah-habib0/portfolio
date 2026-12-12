@@ -1,17 +1,17 @@
-import { site } from "@/content/site";
+import { site, ui } from "@/content/site";
+import { assetPath } from "@/lib/asset-path";
 
 export function Contact() {
   return (
-    <footer id="contact" className="bg-ink text-haze">
-      <div className="container-page py-24 max-[900px]:py-16">
-        <h2 className="t-section mb-6">Contact</h2>
-        <p>The quickest way to reach me is email.</p>
-        <a className="contact-email mt-4 inline-block max-w-full" href={`mailto:${site.email}`}>{site.email}</a>
-        <div className="t-ui mt-8 flex flex-wrap gap-6">
-          <a className="link" href={site.github}>GitHub</a>
-          <a className="link" href={site.linkedin}>LinkedIn</a>
+    <footer className="site-footer" id="contact">
+      <div className="shell contact-row">
+        <h2 className="small-heading">{ui.contact}</h2>
+        <div className="contact-links">
+          <a href={`mailto:${site.email}`}>{ui.email}</a>
+          <a href={site.github}>{ui.nav.github}</a>
+          <a href={site.linkedin}>{ui.nav.linkedin}</a>
+          <a href={assetPath(site.resume)} download>{ui.nav.resume}</a>
         </div>
-        <p className="t-ui mt-16 text-mist">© 2026 Abdullah</p>
       </div>
     </footer>
   );
