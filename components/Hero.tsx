@@ -5,7 +5,10 @@ export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-heading">
       <h1 id="hero-heading">{site.name}</h1>
-      <p className="hero-role">{site.title}</p>
+      <p className="hero-role">
+        <span>{site.title}</span>
+        <a className="hero-email" href={`mailto:${site.email}`}>{site.email}</a>
+      </p>
       <p className="hero-summary">{site.tagline}</p>
       <div className="actions">
         <a className="button button-primary" href="#projects">{ui.hero.projects}</a>
