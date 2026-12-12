@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import type { Project } from "@/content/projects";
 import { Contact } from "./Contact";
@@ -12,7 +13,7 @@ export function CaseStudy({ project, next }: CaseStudyProps) {
     <>
       <main id="main-content" tabIndex={-1} className="container-page space-y-12 pb-24 pt-8">
         <header className="space-y-8">
-          <a href="/#work" className="t-ui link inline-block">All work</a>
+          <Link href="/#work" className="t-ui link inline-block">All work</Link>
           <h1 className="t-name case-title">{project.title}</h1>
           <p className="max-w-[40em] text-[26px] leading-snug">{project.summary}</p>
           <FactList facts={[
@@ -32,7 +33,7 @@ export function CaseStudy({ project, next }: CaseStudyProps) {
         ))}
         {project.figures?.map(({ src, alt, caption, width, height }) => (
           <figure className="space-y-3" key={src}>
-            <Image src={src} alt={alt} width={width} height={height} className="h-auto max-w-full" />
+            <Image src={`${process.env.PORTFOLIO_BASE_PATH ?? ""}${src}} alt={alt} width={width} height={height} className="h-auto max-w-full" />
             <figcaption className="t-ui text-slate">{caption}</figcaption>
           </figure>
         ))}
@@ -41,7 +42,7 @@ export function CaseStudy({ project, next }: CaseStudyProps) {
             {project.links.map(({ href, label }) => <a className="link" key={href} href={href}>{label}</a>)}
           </div>
         ) : null}
-        {next && <a className="t-ui link inline-block" href={`/work/${next.slug}/`}>Next project: {next.title}</a>}
+        {next && <Link className="t-ui link inline-block" href={`/work/${next.slug}/`}>Next project: {next.title}</Link>}
       </main>
       <Contact />
     </>

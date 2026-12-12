@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Project } from "@/content/projects";
 import { DiagramFrame } from "./DiagramFrame";
 import { Metrics } from "./Metrics";
@@ -17,7 +18,7 @@ export function ProjectBlock({ project }: ProjectBlockProps) {
       <DiagramFrame diagram={project.diagram} />
       {project.metrics?.length ? <Metrics metrics={project.metrics} /> : null}
       <p className="text-[17px]">{project.stack.join(", ")}</p>
-      <a className="link t-ui inline-block" href={`/work/${project.slug}/`} aria-label={`Read the case study for ${project.title}`}>Read the case study</a>
+      <Link className="link t-ui inline-block" href={`/work/${project.slug}/`} aria-label={`Read the case study for ${project.title}`}>Read the case study</Link>
     </article>
   );
 }

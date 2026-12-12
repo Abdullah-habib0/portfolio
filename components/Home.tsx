@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { projects } from "@/content/projects";
 import { site } from "@/content/site";
 import { Contact } from "./Contact";
@@ -9,7 +10,7 @@ export function Home() {
   return (
     <>
       <nav aria-label="Main" className="container-page flex flex-wrap items-center justify-between gap-x-8 gap-y-4 py-6">
-        <a href="/" className="t-ui font-bold">{site.name}</a>
+        <Link href="/" className="t-ui font-bold">{site.name}</Link>
         <div className="t-ui flex flex-wrap items-center gap-x-6 gap-y-3">
           <a className="link" href="#work">Work</a>
           <a className="link" href="#about">About</a>
