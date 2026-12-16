@@ -13,6 +13,24 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "ai-dental-assistant",
+    title: "AI Dental Assistant",
+    category: "Conversational AI",
+    summary: "An AI receptionist that answers dental clinic questions by voice and chat. Patients can book on a voice call and check the same appointment in chat.",
+    stack: ["Next.js", "FastAPI", "LangGraph", "LiveKit", "Qdrant"],
+    preview: {
+      src: "/work/ai-dental-assistant.webp", width: 1140, height: 690,
+      alt: "Bright Smile Dental homepage with the AI receptionist open and a button to start a voice call.",
+    },
+    action: { label: "Live Demo", href: "https://ai-dental-assistant-frontend.vercel.app/" },
+    repository: "https://github.com/Abdullah-habib0/AI-dental-assistant",
+    sections: [
+      { heading: "Voice and chat", body: "Patients can speak to the receptionist in a browser or type in the chat widget. LiveKit handles the call, Deepgram transcribes speech, and Cartesia turns replies into audio. Both channels use the same FastAPI backend." },
+      { heading: "Clinic questions", body: "The assistant looks up prices and opening hours in clinic records. For questions about procedures and preparation, it searches clinic documents in Qdrant using both keywords and meaning." },
+      { heading: "Appointment scheduling", body: "The receptionist checks availability and reads back the details before asking for confirmation. PostgreSQL prevents two patients from taking the same slot. Patients can look up, reschedule, or cancel a booking from either channel." },
+    ],
+  },
+  {
     slug: "invoiceproof",
     title: "InvoiceProof",
     category: "Document intelligence",
