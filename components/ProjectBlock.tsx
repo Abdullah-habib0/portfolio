@@ -12,7 +12,7 @@ export function ProjectBlock({ project, wide }: ProjectBlockProps) {
 
   return (
     <article className={wide ? "project-card project-card-wide" : "project-card"} aria-labelledby={heading}>
-      <ProjectPreview preview={project.preview} eager={!wide} />
+      <ProjectPreview project={project} eager={!wide} />
       <div className="project-body">
         <p className="project-category">{project.category}</p>
         <h3 id={heading}>{project.title}</h3>

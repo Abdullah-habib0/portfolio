@@ -23,7 +23,7 @@ export function CaseStudy({ project, next }: CaseStudyProps) {
             {project.repository && <a className="button" href={project.repository}>{ui.nav.github}</a>}
           </div>
         </header>
-        <ProjectPreview preview={project.preview} eager />
+        <ProjectPreview project={project} eager />
         {project.metrics && <Metrics metrics={project.metrics} />}
         <div className="case-sections">
           {project.sections.map(({ heading, body }) => (

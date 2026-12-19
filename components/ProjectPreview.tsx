@@ -1,10 +1,15 @@
+import { VideoPreview } from "./VideoPreview";
 import Image from "next/image";
 import type { Project } from "@/content/projects";
 import { assetPath } from "@/lib/asset-path";
 
-type ProjectPreviewProps = { preview: Project["preview"]; eager?: boolean };
+type ProjectPreviewProps = { project: Project; eager?: boolean };
 
-export function ProjectPreview({ preview, eager }: ProjectPreviewProps) {
+export function ProjectPreview({ project, eager }: ProjectPreviewProps) {
+  const { preview, video, title, slug } = project;
+  if (video) {
+    return <VideoPreview video={video} title={title} poster={preview.src} slug={slug} />;
+  }
   return (
     <figure className="project-preview">
       <div className="preview-image">
