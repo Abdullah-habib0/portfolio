@@ -7,6 +7,7 @@ export type Project = {
   preview: { src: string; alt: string; width: number; height: number; caption?: string };
   action: { label: string; href: string };
   repository?: string;
+  video?: { src: string; duration: string; hasAudio?: boolean };
   metrics?: { value: string; label: string }[];
   sections: { heading: string; body: string }[];
 };
@@ -18,9 +19,10 @@ export const projects: Project[] = [
     category: "Conversational AI",
     summary: "An AI receptionist that answers dental clinic questions by voice and chat. Patients can book on a voice call and check the same appointment in chat.",
     stack: ["Next.js", "FastAPI", "LangGraph", "LiveKit", "Qdrant"],
+    video: { src: "/videos/ai-dental-assistant.mp4", duration: "1:13", hasAudio: true },
     preview: {
-      src: "/work/ai-dental-assistant.webp", width: 1140, height: 690,
-      alt: "Bright Smile Dental homepage with the AI receptionist open and a button to start a voice call.",
+      src: "/videos/ai-dental-assistant.webp", width: 1280, height: 720,
+      alt: "Bright Smile Dental receptionist demonstrating voice appointment booking.",
     },
     action: { label: "Live Demo", href: "https://ai-dental-assistant-frontend.vercel.app/" },
     repository: "https://github.com/Abdullah-habib0/AI-dental-assistant",
@@ -36,9 +38,10 @@ export const projects: Project[] = [
     category: "Document intelligence",
     summary: "An AI-powered application that extracts invoice and receipt data, flags discrepancies for review, and exports approved records.",
     stack: ["Next.js", "Veryfi OCR", "Vercel Workflows", "Supabase"],
+    video: { src: "/videos/invoiceproof.mp4", duration: "1:25" },
     preview: {
-      src: "/work/invoiceproof.webp", width: 1140, height: 690,
-      alt: "InvoiceProof showing a synthetic invoice alongside its extracted fields and review controls.",
+      src: "/videos/invoiceproof.webp", width: 1280, height: 720,
+      alt: "InvoiceProof walkthrough from an invoice PDF to an approved record.",
     },
     action: { label: "Live Demo", href: "https://invoice-proof.vercel.app/" },
     repository: "https://github.com/Abdullah-habib0/InvoiceProof",
@@ -54,9 +57,10 @@ export const projects: Project[] = [
     category: "Conversational commerce",
     summary: "An e-commerce storefront with an AI shopping agent for finding products, managing carts, and reviewing orders in natural language.",
     stack: ["Next.js", "LangGraph", "FastAPI", "Groq", "Supabase"],
+    video: { src: "/videos/shopcompass.mp4", duration: "1:02" },
     preview: {
-      src: "/work/shopcompass.webp", width: 1140, height: 690,
-      alt: "ShopCompass demo storefront with the AI shopping assistant open on the storefront homepage.",
+      src: "/videos/shopcompass.webp", width: 1280, height: 720,
+      alt: "ShopCompass shopping assistant open on the storefront.",
     },
     action: { label: "Live Demo", href: "https://shopcompass.vercel.app/" },
     repository: "https://github.com/Abdullah-habib0/ShopCompass",

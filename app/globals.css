@@ -203,3 +203,36 @@ h1, h2, h3 { font-weight: 600; line-height: 1.15; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+.video-preview { display: block; position: relative; aspect-ratio: 16 / 9; }
+.video-preview:focus-visible { outline-offset: -3px; }
+.video-preview video { width: 100%; height: 100%; object-fit: contain; }
+.video-label {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 11px;
+  background: var(--background);
+  color: var(--text);
+  border: 1px solid var(--border-hover);
+  border-radius: var(--control-radius);
+  font-size: 13px;
+  font-weight: 550;
+  pointer-events: none;
+}
+.video-label svg, .video-preview:hover .video-label { color: var(--accent); }
+.video-label span { color: var(--muted); font-variant-numeric: tabular-nums; }
+.video-page {
+  display: grid;
+  align-content: center;
+  gap: 16px;
+  min-height: 100svh;
+  padding-block: 20px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.video-page h1 { font-size: 24px; letter-spacing: -0.03em; }
+.video-page video { width: 100%; aspect-ratio: 16 / 9; max-height: 75svh; background: var(--background); }
+.video-page input { width: min(100%, 460px); padding: 6px; background: var(--surface); }
