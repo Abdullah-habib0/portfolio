@@ -37,7 +37,7 @@ export const site = {
 
 export const ui = {
   nav: { projects: "Projects", experience: "Experience", github: "GitHub", linkedin: "LinkedIn", resume: "Resume" },
-  hero: { projects: "View Projects", resume: "Download Resume" },
+  hero: { projects: "View Projects", viewResume: "View Resume", resume: "Download Resume" },
   projects: "Featured projects",
   experience: "Experience",
   skills: "Technical skills",
