@@ -29,8 +29,9 @@ export const site = {
   ],
   skills: [
     { group: "AI engineering", items: ["LangGraph", "LangChain", "RAG", "Hugging Face", "LoRA", "Unsloth"] },
-    { group: "Backend and data", items: ["Python", "FastAPI", "Postgres", "Supabase", "SQLite"] },
-    { group: "Application development", items: ["Next.js", "TypeScript", "React", "Tailwind CSS", "Vercel"] },
+    { group: "Backend and data", items: ["Python", "FastAPI", "Postgres", "Qdrant", "Supabase", "SQLite"] },
+    { group: "Voice AI", items: ["LiveKit", "Deepgram", "Cartesia"] },
+    { group: "Development tools", items: ["Coding agents (Codex)", "Next.js", "Git", "GitHub", "Vercel"] },
   ],
 };
 
