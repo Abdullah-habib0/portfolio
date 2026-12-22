@@ -14,7 +14,7 @@ export function Navbar() {
           <a href="#experience">{nav.experience}</a>
           <a href={site.github}>{nav.github}</a>
           <a href={site.linkedin}>{nav.linkedin}</a>
-          <a className="button button-small" href={assetPath(site.resume)} download>{nav.resume}</a>
+          <a className="button button-small" href={assetPath(site.resume)} target="_blank" rel="noopener">{nav.resume}</a>
         </div>
       </nav>
     </header>

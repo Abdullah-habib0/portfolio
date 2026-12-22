@@ -12,6 +12,7 @@ export function Hero() {
       <p className="hero-summary">{site.tagline}</p>
       <div className="actions">
         <a className="button button-primary" href="#projects">{ui.hero.projects}</a>
+        <a className="button" href={assetPath(site.resume)} target="_blank" rel="noopener">{ui.hero.viewResume}</a>
         <a className="button" href={assetPath(site.resume)} download>{ui.hero.resume}</a>
         <a className="button button-plain" href={site.github}>{ui.nav.github}</a>
       </div>

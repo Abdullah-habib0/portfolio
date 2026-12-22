@@ -10,7 +10,7 @@ export function Contact() {
           <a href={`mailto:${site.email}`}>{ui.email}</a>
           <a href={site.github}>{ui.nav.github}</a>
           <a href={site.linkedin}>{ui.nav.linkedin}</a>
-          <a href={assetPath(site.resume)} download>{ui.nav.resume}</a>
+          <a href={assetPath(site.resume)} target="_blank" rel="noopener">{ui.nav.resume}</a>
         </div>
       </div>
     </footer>
