@@ -15,10 +15,10 @@ export const site = {
   },
   experience: [
     {
-      dates: "Mar 2026 to present",
+      dates: "Mar 2026 to Dec 2026",
       org: "Tafsol Technologies",
       role: "Associate AI Engineer",
-      summary: "Builds agentic systems with LangGraph and FastAPI, including conversational shopping tools.",
+      summary: "Built agentic systems with LangGraph and FastAPI, including conversational shopping tools.",
     },
     {
       dates: "Jun to Jul 2025",
